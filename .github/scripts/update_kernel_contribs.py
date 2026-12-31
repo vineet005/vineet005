@@ -172,7 +172,7 @@ def build_reviews(reviews, commits):
         subject = r["subject"].replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
         link = "https://lore.kernel.org/all/" + urllib.parse.quote(msgid, safe="@") + "/"
         commit = merged.get(r["subject"].lower())
-        status = f"[commit]({commit})" if commit else "Not yet"
+        status = f"[commit]({commit})" if commit else "—"
         table.append(f"| {r['date']} | {', '.join(r['tags'])} | [{subject}]({link}) | {status} |")
     summary = " · ".join(
         f"**{sum(tag in r['tags'] for _, r in latest.values())}** {tag}"
