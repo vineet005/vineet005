@@ -174,7 +174,22 @@ def build_reviews(reviews, commits):
         commit = merged.get(r["subject"].lower())
         status = f"[commit]({commit})" if commit else "Not yet"
         table.append(f"| {r['date']} | {', '.join(r['tags'])} | [{subject}]({link}) | {status} |")
-    return "<!-- KERNEL-REVIEWS-START -->\n" + "\n".join(table) + "\n<!-- KERNEL-REVIEWS-END -->"
+    summary = " · ".join(
+        f"**{sum(tag in r['tags'] for _, r in latest.values())}** {tag}"
+        for tag in ("Reviewed-by", "Tested-by", "Acked-by")
+        if any(tag in r["tags"] for _, r in latest.values())
+    )
+    block = [
+        summary,
+        "",
+        "<details>",
+        "<summary>Patches I have reviewed or tested on the kernel mailing lists</summary>",
+        "",
+        *table,
+        "",
+        "</details>",
+    ]
+    return "<!-- KERNEL-REVIEWS-START -->\n" + "\n".join(block) + "\n<!-- KERNEL-REVIEWS-END -->"
 
 
 def write_stats(patches, reviews):

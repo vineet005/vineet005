@@ -43,10 +43,12 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 
 ### Reviews and testing
 
+<!-- KERNEL-REVIEWS-START -->
+**12** Reviewed-by · **12** Tested-by
+
 <details>
 <summary>Patches I have reviewed or tested on the kernel mailing lists</summary>
 
-<!-- KERNEL-REVIEWS-START -->
 | Date | Tags | Patch | In Linus's tree |
 | :--- | :--- | :--- | :--- |
 | 2026-12-31 | Reviewed-by, Tested-by | [inet: frags: fix use-after-free of sockets in reassembly](https://lore.kernel.org/all/20261231114049.459874-1-vineet789thakran@gmail.com/) | Not yet |
@@ -61,9 +63,9 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 | 2026-12-28 | Reviewed-by, Tested-by | [netdevsim: fix deadlock in nsim_dev_health_break_write()](https://lore.kernel.org/all/20261228120310.909375-1-vineet789thakran@gmail.com/) | Not yet |
 | 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://lore.kernel.org/all/20261225101455.305685-1-vineet789thakran@gmail.com/) | Not yet |
 | 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) | Not yet |
-<!-- KERNEL-REVIEWS-END -->
 
 </details>
+<!-- KERNEL-REVIEWS-END -->
 
 ## Apache Kafka
 
