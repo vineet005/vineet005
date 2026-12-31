@@ -158,15 +158,22 @@ def update_reviews():
     return state["reviews"]
 
 
-def build_reviews(reviews):
-    table = ["| Date | Tags | Patch |", "| :--- | :--- | :--- |"]
+def build_reviews(reviews, commits):
+    merged = {
+        c["commit"]["message"].splitlines()[0].lower(): c["html_url"]
+        for c in commits
+        if REVIEW_TAG_RE.search(c["commit"]["message"])
+    }
+    table = ["| Date | Tags | Patch | In Linus's tree |", "| :--- | :--- | :--- | :--- |"]
     latest = {}
     for msgid, r in sorted(reviews.items(), key=lambda i: (i[1]["date"], i[0]), reverse=True):
         latest.setdefault(r["subject"], (msgid, r))
     for msgid, r in list(latest.values())[:30]:
         subject = r["subject"].replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
         link = "https://lore.kernel.org/all/" + urllib.parse.quote(msgid, safe="@") + "/"
-        table.append(f"| {r['date']} | {', '.join(r['tags'])} | [{subject}]({link}) |")
+        commit = merged.get(r["subject"].lower())
+        status = f"[commit]({commit})" if commit else "Not yet"
+        table.append(f"| {r['date']} | {', '.join(r['tags'])} | [{subject}]({link}) | {status} |")
     return "<!-- KERNEL-REVIEWS-START -->\n" + "\n".join(table) + "\n<!-- KERNEL-REVIEWS-END -->"
 
 
@@ -185,7 +192,7 @@ def main():
 
     block = build_section(found.values())
     readme = pattern.sub(lambda _: block, readme)
-    reviews = build_reviews(update_reviews())
+    reviews = build_reviews(update_reviews(), found.values())
     readme = re.sub(
         r"<!-- KERNEL-REVIEWS-START -->.*?<!-- KERNEL-REVIEWS-END -->",
         lambda _: reviews,

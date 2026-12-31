@@ -2,7 +2,7 @@
 
 Backend software engineer in Bangalore, and open-source contributor to the Linux kernel and Apache Kafka.
 
-I build distributed payment systems in Java, and fix bugs in the kernel's USB and IIO subsystems.
+I build distributed payment systems in Java, and fix bugs across the Linux kernel, including USB, IIO, filesystems and the driver core.
 
 [LinkedIn](https://linkedin.com/in/vineet-thakran-3b5063228) · [Email](mailto:vineet789thakran@gmail.com) · [Kernel mailing list](https://lore.kernel.org/all/?q=f:vineet789thakran@gmail.com)
 
@@ -83,6 +83,7 @@ Mockito
 
 - Fixed a syzbot-reported memory leak, a NULL pointer dereference and a concurrent-bind race in the USB Audio Class gadget drivers (f_uac1/f_uac2).
 - Fixed power-down ordering, register locking and input validation bugs in the IIO cm3232 light sensor driver.
+- Sent fixes for btrfs, f2fs, erofs, FUSE and the driver core.
 
 ### Patches in Linus's tree
 
@@ -111,20 +112,20 @@ This table updates automatically.
 Patches I have reviewed or tested on the kernel mailing lists. This table also updates automatically.
 
 <!-- KERNEL-REVIEWS-START -->
-| Date | Tags | Patch |
-| :--- | :--- | :--- |
-| 2026-12-31 | Reviewed-by, Tested-by | [inet: frags: fix use-after-free of sockets in reassembly](https://lore.kernel.org/all/20261231114049.459874-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix stale min_rtt_us after long idle](https://lore.kernel.org/all/20261231104803.338290-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix a connection stuck in PROBE_RTT after long idle](https://lore.kernel.org/all/20261231104753.337979-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [selftests: rtnetlink: Fix address proto test with new iproute2](https://lore.kernel.org/all/20261231104743.337746-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [bridge: Pass STP and LLDP frames through the LOCAL_IN hook](https://lore.kernel.org/all/20261231104721.337016-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [ip: fix use-after-free of sockets when fragmenting a frag_list](https://lore.kernel.org/all/20261231093524.198775-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [net/sched: cls_flow: fix reading of the VLAN tag](https://lore.kernel.org/all/20261231093503.198131-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [net/sched: em_meta: do not read the VLAN tag from the network header](https://lore.kernel.org/all/20261231093454.197806-1-vineet789thakran@gmail.com/) |
-| 2026-12-31 | Reviewed-by, Tested-by | [packet: fix VLAN TCI extraction on SOCK_DGRAM](https://lore.kernel.org/all/20261231093429.197111-1-vineet789thakran@gmail.com/) |
-| 2026-12-28 | Reviewed-by, Tested-by | [netdevsim: fix deadlock in nsim_dev_health_break_write()](https://lore.kernel.org/all/20261228120310.909375-1-vineet789thakran@gmail.com/) |
-| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://lore.kernel.org/all/20261225101455.305685-1-vineet789thakran@gmail.com/) |
-| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) |
+| Date | Tags | Patch | In Linus's tree |
+| :--- | :--- | :--- | :--- |
+| 2026-12-31 | Reviewed-by, Tested-by | [inet: frags: fix use-after-free of sockets in reassembly](https://lore.kernel.org/all/20261231114049.459874-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix stale min_rtt_us after long idle](https://lore.kernel.org/all/20261231104803.338290-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix a connection stuck in PROBE_RTT after long idle](https://lore.kernel.org/all/20261231104753.337979-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [selftests: rtnetlink: Fix address proto test with new iproute2](https://lore.kernel.org/all/20261231104743.337746-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [bridge: Pass STP and LLDP frames through the LOCAL_IN hook](https://lore.kernel.org/all/20261231104721.337016-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [ip: fix use-after-free of sockets when fragmenting a frag_list](https://lore.kernel.org/all/20261231093524.198775-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [net/sched: cls_flow: fix reading of the VLAN tag](https://lore.kernel.org/all/20261231093503.198131-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [net/sched: em_meta: do not read the VLAN tag from the network header](https://lore.kernel.org/all/20261231093454.197806-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-31 | Reviewed-by, Tested-by | [packet: fix VLAN TCI extraction on SOCK_DGRAM](https://lore.kernel.org/all/20261231093429.197111-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-28 | Reviewed-by, Tested-by | [netdevsim: fix deadlock in nsim_dev_health_break_write()](https://lore.kernel.org/all/20261228120310.909375-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://lore.kernel.org/all/20261225101455.305685-1-vineet789thakran@gmail.com/) | Not yet |
+| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) | Not yet |
 <!-- KERNEL-REVIEWS-END -->
 
 ## Apache Kafka
