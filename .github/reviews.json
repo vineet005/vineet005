@@ -1,0 +1,115 @@
+{
+ "last": {
+  "org.kernel.vger.linux-fsdevel": 380664,
+  "org.kernel.vger.linux-iio": 136306,
+  "org.kernel.vger.linux-kernel": 6782674,
+  "org.kernel.vger.linux-usb": 142367,
+  "org.kernel.vger.netdev": 1330778
+ },
+ "reviews": {
+  "20261225101003.286565-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-25",
+   "subject": "net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261225101455.305685-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-25",
+   "subject": "net/sched: sch_htb: reject quantum above INT_MAX",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261228120310.909375-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-28",
+   "subject": "netdevsim: fix deadlock in nsim_dev_health_break_write()",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231093429.197111-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "packet: fix VLAN TCI extraction on SOCK_DGRAM",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231093454.197806-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "net/sched: em_meta: do not read the VLAN tag from the network header",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231093503.198131-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "net/sched: cls_flow: fix reading of the VLAN tag",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231093514.198437-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "inet: frags: fix use-after-free of sockets in reassembly",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231093524.198775-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "ip: fix use-after-free of sockets when fragmenting a frag_list",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231104721.337016-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "bridge: Pass STP and LLDP frames through the LOCAL_IN hook",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231104743.337746-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "selftests: rtnetlink: Fix address proto test with new iproute2",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231104753.337979-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "tcp_bbr: fix a connection stuck in PROBE_RTT after long idle",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231104803.338290-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "tcp_bbr: fix stale min_rtt_us after long idle",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20261231114049.459874-1-vineet789thakran@gmail.com": {
+   "date": "2026-12-31",
+   "subject": "inet: frags: fix use-after-free of sockets in reassembly",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  }
+ }
+}
