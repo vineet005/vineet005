@@ -10,8 +10,8 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg"><img src="./assets/languages-light.svg" width="400" alt="Languages: Java, C, C++, Python, SQL"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kernel-dark.svg"><img src="./assets/kernel-light.svg" width="400" alt="Linux kernel: device drivers, USB gadget, IIO, KASAN, syzbot, QEMU, Git"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/backend-dark.svg"><img src="./assets/backend-light.svg" width="400" alt="Backend and systems: Spring, microservices, REST, SOAP, concurrency, JVM tuning"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/data-dark.svg"><img src="./assets/data-light.svg" width="400" alt="Data and messaging: PostgreSQL, MySQL, Redis, Kafka, DB2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/backend-dark.svg"><img src="./assets/backend-light.svg" width="400" alt="Backend and systems: Spring, Django, Flask, microservices, REST, SOAP, concurrency, JVM tuning"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/data-dark.svg"><img src="./assets/data-light.svg" width="400" alt="Data and messaging: PostgreSQL, MySQL, Redis, Kafka, IBM DB2"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/devops-dark.svg"><img src="./assets/devops-light.svg" width="400" alt="Cloud and DevOps: AWS, Docker, Jenkins, CI/CD"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg"><img src="./assets/tools-light.svg" width="400" alt="Build and test: Gradle, Maven, JUnit, Mockito, Postman, Jira, Bitbucket"></picture>
 
