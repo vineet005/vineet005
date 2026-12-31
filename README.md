@@ -21,10 +21,6 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 
 ## Linux Kernel
 
-- Fixed a syzbot-reported memory leak, a NULL pointer dereference and a concurrent-bind race in the USB Audio Class gadget drivers.
-- Fixed power-down ordering, register locking and input validation bugs in the IIO cm3232 light sensor driver.
-- Sent fixes for btrfs, f2fs, erofs, FUSE and the driver core.
-
 ### Patches in Linus's tree
 
 <!-- KERNEL-CONTRIB-START -->
