@@ -1,93 +1,31 @@
-# Hi, I'm Vineet Thakran
+# Hi, I'm Vineet Thakran 👋
 
-Backend software engineer in Bangalore, and open-source contributor to the Linux kernel and Apache Kafka.
+**Backend Engineer · Linux Kernel · Distributed Systems · Open Source**
 
-I build distributed payment systems in Java, and fix bugs across the Linux kernel, including USB, IIO, filesystems and the driver core.
+I'm a backend engineer in Bangalore, building payment systems in Java. I also fix bugs across the Linux kernel, including USB, IIO, filesystems and the driver core, and contribute to Apache Kafka.
 
 [LinkedIn](https://linkedin.com/in/vineet-thakran-3b5063228) · [Email](mailto:vineet789thakran@gmail.com) · [Kernel mailing list](https://lore.kernel.org/all/?q=f:vineet789thakran@gmail.com)
 
-## Skills
+## Tech Stack
 
-**Languages**
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg"><img src="./assets/languages-light.svg" width="400" alt="Languages: Java, C, C++, Python, SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kernel-dark.svg"><img src="./assets/kernel-light.svg" width="400" alt="Linux kernel: device drivers, USB gadget, IIO, KASAN, syzbot, QEMU, Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/backend-dark.svg"><img src="./assets/backend-light.svg" width="400" alt="Backend and systems: Spring, microservices, REST, SOAP, concurrency, JVM tuning"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/data-dark.svg"><img src="./assets/data-light.svg" width="400" alt="Data and messaging: PostgreSQL, MySQL, Redis, Kafka, DB2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/devops-dark.svg"><img src="./assets/devops-light.svg" width="400" alt="Cloud and DevOps: AWS, Docker, Jenkins, CI/CD"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg"><img src="./assets/tools-light.svg" width="400" alt="Build and test: Gradle, Maven, JUnit, Mockito, Postman, Jira, Bitbucket"></picture>
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" title="C" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">
-</p>
+## Open Source at a Glance
 
-SQL
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats-light.svg" width="800" alt="Kernel patches in Linus's tree and patches reviewed or tested"></picture>
 
-**Linux kernel**
+## Linux Kernel
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
-</p>
-
-Device drivers, USB gadget, IIO, KASAN, syzbot, QEMU
-
-**Backend**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring" title="Spring" width="40" height="40">
-</p>
-
-Spring Boot, Spring MVC, microservices, REST and SOAP APIs
-
-**Distributed systems**
-
-System design, concurrency, distributed locks, idempotency, event-driven architecture, JVM tuning
-
-**Data**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40">
-</p>
-
-DB2
-
-**Infrastructure**
-
-<p>
-<img src="https://cdn.simpleicons.org/apachekafka/231F20/FFFFFF" alt="Apache Kafka" title="Apache Kafka" width="40" height="40">
-<img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="40" height="40">
-</p>
-
-CI/CD
-
-**Testing and tooling**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" alt="JUnit" title="JUnit" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" alt="Gradle" title="Gradle" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Maven" title="Maven" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bitbucket/bitbucket-original.svg" alt="Bitbucket" title="Bitbucket" width="40" height="40">
-</p>
-
-Mockito
-
-## Experience
-
-- **Software Engineer, Card91** (Feb 2026 – present): UPI payment services in Java 21.
-- **Software Engineer, Go Digit Life Insurance** (May 2024 – Feb 2026): Java and Spring Boot microservices.
-
-## Linux Kernel Contributions
-
-- Fixed a syzbot-reported memory leak, a NULL pointer dereference and a concurrent-bind race in the USB Audio Class gadget drivers (f_uac1/f_uac2).
+- Fixed a syzbot-reported memory leak, a NULL pointer dereference and a concurrent-bind race in the USB Audio Class gadget drivers.
 - Fixed power-down ordering, register locking and input validation bugs in the IIO cm3232 light sensor driver.
 - Sent fixes for btrfs, f2fs, erofs, FUSE and the driver core.
 
 ### Patches in Linus's tree
-
-This table updates automatically.
 
 <!-- KERNEL-CONTRIB-START -->
 **9** Authored
@@ -105,11 +43,12 @@ This table updates automatically.
 | 2026-12-05 | Authored | [iio: light: tsl4531: Use device-managed cleanup in probe](https://github.com/torvalds/linux/commit/bc3b9be62855331595def0511f4d186e78a4e638) |
 <!-- KERNEL-CONTRIB-END -->
 
-[All mainline commits mentioning me](https://github.com/search?q=repo%3Atorvalds%2Flinux+%22vineet789thakran%40gmail.com%22&type=commits)
+[All mainline commits mentioning me →](https://github.com/search?q=repo%3Atorvalds%2Flinux+%22vineet789thakran%40gmail.com%22&type=commits)
 
 ### Reviews and testing
 
-Patches I have reviewed or tested on the kernel mailing lists. This table also updates automatically.
+<details>
+<summary>Patches I have reviewed or tested on the kernel mailing lists</summary>
 
 <!-- KERNEL-REVIEWS-START -->
 | Date | Tags | Patch | In Linus's tree |
@@ -128,14 +67,18 @@ Patches I have reviewed or tested on the kernel mailing lists. This table also u
 | 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) | Not yet |
 <!-- KERNEL-REVIEWS-END -->
 
+</details>
+
 ## Apache Kafka
 
-[My pull requests](https://github.com/apache/kafka/pulls?q=author:vineet005), currently in review:
+| Pull request | Focus |
+| :--- | :--- |
+| [KAFKA-21650](https://github.com/apache/kafka/pull/24497) | Self-heal follower replicas when a recovered log tail conflicts with the leader |
+| [KAFKA-21593](https://github.com/apache/kafka/pull/24511) | Prevent replication cycles in bidirectional MirrorMaker 2 flows |
+| [KAFKA-21493](https://github.com/apache/kafka/pull/24495) | Propagate record headers in Kafka Streams KTableSource |
+| [KAFKA-5666](https://github.com/apache/kafka/pull/24450) | Warn when the offsets topic replication factor exceeds the broker count |
 
-- [KAFKA-21650](https://github.com/apache/kafka/pull/24497): self-heal follower replicas when a recovered log tail conflicts with the leader
-- [KAFKA-21593](https://github.com/apache/kafka/pull/24511): prevent replication cycles in bidirectional MirrorMaker 2 flows
-- [KAFKA-21493](https://github.com/apache/kafka/pull/24495): propagate record headers in Kafka Streams KTableSource
-- [KAFKA-5666](https://github.com/apache/kafka/pull/24450): warn when the offsets topic replication factor exceeds the broker count
+[All my Kafka pull requests →](https://github.com/apache/kafka/pulls?q=author:vineet005)
 
 ## Projects
 
@@ -149,3 +92,8 @@ Patches I have reviewed or tested on the kernel mailing lists. This table also u
 - 1000+ problems solved on CodeChef, LeetCode, Codeforces and HackerRank.
 - CodeChef 5 stars, Division 1, with ranks 5, 6 and 8 in rated contests.
 - B.Tech in Computer Science and Engineering, CGPA 8.61.
+
+## Experience
+
+- **Software Engineer, Card91** (Feb 2026 – present): UPI payment services in Java 21.
+- **Software Engineer, Go Digit Life Insurance** (May 2024 – Feb 2026): Java and Spring Boot microservices.

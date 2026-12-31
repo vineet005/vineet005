@@ -177,6 +177,22 @@ def build_reviews(reviews, commits):
     return "<!-- KERNEL-REVIEWS-START -->\n" + "\n".join(table) + "\n<!-- KERNEL-REVIEWS-END -->"
 
 
+def write_stats(patches, reviews):
+    columns = [(patches, "patches in Linus's tree"), (reviews, "patches reviewed or tested")]
+    themes = {"light": ("#ffffff", "#d0d7de", "#0969da", "#59636e"), "dark": ("#0d1117", "#30363d", "#4493f8", "#9198a1")}
+    for theme, (bg, border, accent, muted) in themes.items():
+        out = [
+            '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">',
+            f'<rect x=".5" y=".5" width="799" height="119" rx="10" fill="{bg}" stroke="{border}"/>',
+        ]
+        for x, (value, label) in zip((200, 600), columns):
+            out.append(f'<text x="{x}" y="64" font-size="40" font-weight="700" fill="{accent}">{value}</text>')
+            out.append(f'<text x="{x}" y="92" font-size="14" fill="{muted}">{label}</text>')
+        out.append("</svg>")
+        with open(f"assets/stats-{theme}.svg", "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+
+
 def main():
     found = {}
     for query in (f"author-email:{EMAIL}", f'"{EMAIL}"'):
@@ -192,7 +208,10 @@ def main():
 
     block = build_section(found.values())
     readme = pattern.sub(lambda _: block, readme)
-    reviews = build_reviews(update_reviews(), found.values())
+    seen = update_reviews()
+    authored = sum(i["commit"]["author"]["email"].lower() == EMAIL for i in found.values())
+    write_stats(authored, len({r["subject"] for r in seen.values()}))
+    reviews = build_reviews(seen, found.values())
     readme = re.sub(
         r"<!-- KERNEL-REVIEWS-START -->.*?<!-- KERNEL-REVIEWS-END -->",
         lambda _: reviews,
