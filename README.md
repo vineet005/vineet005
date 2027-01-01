@@ -24,10 +24,14 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 ### Patches in Linus's tree
 
 <!-- KERNEL-CONTRIB-START -->
-**9** Authored
+**9** Authored · **4** Reviewed-by
 
 | Date | Role | Commit |
 | :--- | :--- | :--- |
+| 2026-12-31 | Reviewed-by | [bridge: Pass STP and LLDP frames through the LOCAL_IN hook](https://github.com/torvalds/linux/commit/210e6f3181f63d6d0fdddcf5454803840d913f15) |
+| 2026-12-31 | Reviewed-by | [selftests: rtnetlink: Fix address proto test with new iproute2](https://github.com/torvalds/linux/commit/f5bd6445fe80babebdd35e75e8dc357b2b677c16) |
+| 2026-12-28 | Reviewed-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://github.com/torvalds/linux/commit/101c268d249578fb3e8e3a3eae50b95396f93efa) |
+| 2026-12-28 | Reviewed-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://github.com/torvalds/linux/commit/5c30b18f54e0ec3f9cf7f97f12f6e44d429381e9) |
 | 2026-12-14 | Authored | [usb: gadget: f_ncm: reject a max_segment_size too small for an Ethernet header](https://github.com/torvalds/linux/commit/09608fe92c10d1322785e55aa9487e30481160a0) |
 | 2026-12-14 | Authored | [usb: gadget: f_hid: free a pending SET_REPORT buffer on bind](https://github.com/torvalds/linux/commit/24b4997ff47715b7db4f35cf6fe3c293ca462257) |
 | 2026-12-11 | Authored | [usb: gadget: f_uac1: fix feature unit and AC header descriptor leak](https://github.com/torvalds/linux/commit/76b6afb15cf5b1c5df1aa8076e2ff7416b9ca959) |
@@ -54,15 +58,15 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 | 2026-12-31 | Reviewed-by, Tested-by | [inet: frags: fix use-after-free of sockets in reassembly](https://lore.kernel.org/all/20261231114049.459874-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix stale min_rtt_us after long idle](https://lore.kernel.org/all/20261231104803.338290-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix a connection stuck in PROBE_RTT after long idle](https://lore.kernel.org/all/20261231104753.337979-1-vineet789thakran@gmail.com/) | — |
-| 2026-12-31 | Reviewed-by, Tested-by | [selftests: rtnetlink: Fix address proto test with new iproute2](https://lore.kernel.org/all/20261231104743.337746-1-vineet789thakran@gmail.com/) | — |
-| 2026-12-31 | Reviewed-by, Tested-by | [bridge: Pass STP and LLDP frames through the LOCAL_IN hook](https://lore.kernel.org/all/20261231104721.337016-1-vineet789thakran@gmail.com/) | — |
+| 2026-12-31 | Reviewed-by, Tested-by | [selftests: rtnetlink: Fix address proto test with new iproute2](https://lore.kernel.org/all/20261231104743.337746-1-vineet789thakran@gmail.com/) | [commit](https://github.com/torvalds/linux/commit/f5bd6445fe80babebdd35e75e8dc357b2b677c16) |
+| 2026-12-31 | Reviewed-by, Tested-by | [bridge: Pass STP and LLDP frames through the LOCAL_IN hook](https://lore.kernel.org/all/20261231104721.337016-1-vineet789thakran@gmail.com/) | [commit](https://github.com/torvalds/linux/commit/210e6f3181f63d6d0fdddcf5454803840d913f15) |
 | 2026-12-31 | Reviewed-by, Tested-by | [ip: fix use-after-free of sockets when fragmenting a frag_list](https://lore.kernel.org/all/20261231093524.198775-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [net/sched: cls_flow: fix reading of the VLAN tag](https://lore.kernel.org/all/20261231093503.198131-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [net/sched: em_meta: do not read the VLAN tag from the network header](https://lore.kernel.org/all/20261231093454.197806-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [packet: fix VLAN TCI extraction on SOCK_DGRAM](https://lore.kernel.org/all/20261231093429.197111-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-28 | Reviewed-by, Tested-by | [netdevsim: fix deadlock in nsim_dev_health_break_write()](https://lore.kernel.org/all/20261228120310.909375-1-vineet789thakran@gmail.com/) | — |
-| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://lore.kernel.org/all/20261225101455.305685-1-vineet789thakran@gmail.com/) | — |
-| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) | — |
+| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: reject quantum above INT_MAX](https://lore.kernel.org/all/20261225101455.305685-1-vineet789thakran@gmail.com/) | [commit](https://github.com/torvalds/linux/commit/101c268d249578fb3e8e3a3eae50b95396f93efa) |
+| 2026-12-25 | Reviewed-by, Tested-by | [net/sched: sch_htb: avoid signed deficit underflow in htb_dequeue_tree()](https://lore.kernel.org/all/20261225101003.286565-1-vineet789thakran@gmail.com/) | [commit](https://github.com/torvalds/linux/commit/5c30b18f54e0ec3f9cf7f97f12f6e44d429381e9) |
 
 </details>
 <!-- KERNEL-REVIEWS-END -->
