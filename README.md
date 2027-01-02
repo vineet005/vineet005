@@ -48,13 +48,20 @@ I'm a backend engineer in Bangalore, building payment systems in Java. I also fi
 ### Reviews and testing
 
 <!-- KERNEL-REVIEWS-START -->
-**12** Reviewed-by · **12** Tested-by
+**19** Reviewed-by · **18** Tested-by
 
 <details>
 <summary>Patches I have reviewed or tested on the kernel mailing lists</summary>
 
 | Date | Tags | Patch | In Linus's tree |
 | :--- | :--- | :--- | :--- |
+| 2027-01-01 | Reviewed-by, Tested-by | [mm: kmemleak: stop the scan thread with scan_mutex held](https://lore.kernel.org/all/20270101133131.749660-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by | [mm: kmemleak: hold scan_mutex while freeing the kmemleak objects](https://lore.kernel.org/all/20270101133123.749383-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by, Tested-by | [mm: kmemleak: do not block the scan thread on scan_mutex](https://lore.kernel.org/all/20270101133116.749214-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by, Tested-by | [mm: kmemleak: ignore the KASAN tags when splitting an object](https://lore.kernel.org/all/20270101133109.748899-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by, Tested-by | [ftrace: Show all saved module init functions in /proc/kallsyms](https://lore.kernel.org/all/20270101133103.748700-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by, Tested-by | [ftrace: Fail instance creation if the fgraph ops cannot be allocated](https://lore.kernel.org/all/20270101133057.748545-1-vineet789thakran@gmail.com/) | — |
+| 2027-01-01 | Reviewed-by, Tested-by | [writeback: fix use-after-free in bdi_split_work_to_wbs()](https://lore.kernel.org/all/20270101133022.747453-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [inet: frags: fix use-after-free of sockets in reassembly](https://lore.kernel.org/all/20261231114049.459874-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix stale min_rtt_us after long idle](https://lore.kernel.org/all/20261231104803.338290-1-vineet789thakran@gmail.com/) | — |
 | 2026-12-31 | Reviewed-by, Tested-by | [tcp_bbr: fix a connection stuck in PROBE_RTT after long idle](https://lore.kernel.org/all/20261231104753.337979-1-vineet789thakran@gmail.com/) | — |

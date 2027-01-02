@@ -1,10 +1,10 @@
 {
  "last": {
-  "org.kernel.vger.linux-fsdevel": 380699,
-  "org.kernel.vger.linux-iio": 136423,
-  "org.kernel.vger.linux-kernel": 6783427,
-  "org.kernel.vger.linux-usb": 142432,
-  "org.kernel.vger.netdev": 1331121
+  "org.kernel.vger.linux-fsdevel": 380731,
+  "org.kernel.vger.linux-iio": 136469,
+  "org.kernel.vger.linux-kernel": 6784056,
+  "org.kernel.vger.linux-usb": 142478,
+  "org.kernel.vger.netdev": 1331311
  },
  "reviews": {
   "20261225101003.286565-1-vineet789thakran@gmail.com": {
@@ -106,6 +106,61 @@
   "20261231114049.459874-1-vineet789thakran@gmail.com": {
    "date": "2026-12-31",
    "subject": "inet: frags: fix use-after-free of sockets in reassembly",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133022.747453-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "writeback: fix use-after-free in bdi_split_work_to_wbs()",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133057.748545-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "ftrace: Fail instance creation if the fgraph ops cannot be allocated",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133103.748700-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "ftrace: Show all saved module init functions in /proc/kallsyms",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133109.748899-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "mm: kmemleak: ignore the KASAN tags when splitting an object",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133116.749214-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "mm: kmemleak: do not block the scan thread on scan_mutex",
+   "tags": [
+    "Reviewed-by",
+    "Tested-by"
+   ]
+  },
+  "20270101133123.749383-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "mm: kmemleak: hold scan_mutex while freeing the kmemleak objects",
+   "tags": [
+    "Reviewed-by"
+   ]
+  },
+  "20270101133131.749660-1-vineet789thakran@gmail.com": {
+   "date": "2027-01-01",
+   "subject": "mm: kmemleak: stop the scan thread with scan_mutex held",
    "tags": [
     "Reviewed-by",
     "Tested-by"
